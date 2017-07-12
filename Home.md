@@ -8,13 +8,13 @@
 
 **Related modeling papers**
 1. Event segmentation
-    - [Hierarchical Multiscale Recurrent Neural Networks](https://arxiv.org/abs/1609.01704)
-    - [Hierarchical Boundary-Aware Neural Encoder for Video Captioning](https://pdfs.semanticscholar.org/8548/8b4149ba9f683ec5c651a3d3f0b52d078a6e.pdf)
+    - [Hierarchical Multiscale Recurrent Neural Networks](https://arxiv.org/abs/1609.01704) [code]
+    - [Hierarchical Boundary-Aware Neural Encoder for Video Captioning](https://pdfs.semanticscholar.org/8548/8b4149ba9f683ec5c651a3d3f0b52d078a6e.pdf) [[code](http://imagelab.ing.unimore.it/video_captioning)]
 
 2. Question answering
-    - [Ask Me Anything: Dynamic Memory Networks for Natural Language Processing](https://arxiv.org/pdf/1506.07285v1.pdf)
-    - [Memory networks](https://arxiv.org/pdf/1410.3916v10.pdf)
-    - [Dynamic Coattention Networks For Question Answering](https://arxiv.org/abs/1611.01604)
+    - [Ask Me Anything: Dynamic Memory Networks for Natural Language Processing] (https://arxiv.org/pdf/1506.07285v1.pdf) [[code](https://github.com/swstarlab/DynamicMemoryNetworks)]
+    - [Memory networks](https://arxiv.org/abs/1410.3916)
+    - [Dynamic Coattention Networks For Question Answering](https://arxiv.org/abs/1611.01604) [[code](https://github.com/marshmelloX/dynamic-coattention-network)]
 
 3. Attention (temporal)
     - [Describing Videos by Exploiting Temporal Structure](https://arxiv.org/pdf/1502.08029.pdf)

@@ -16,7 +16,10 @@
     - [Memory networks](https://arxiv.org/pdf/1410.3916v10.pdf)
     - [Dynamic Coattention Networks For Question Answering](https://arxiv.org/abs/1611.01604)
 
-3. External memory 
+3. Attention (temporal)
+    - [Describing Videos by Exploiting Temporal Structure](https://arxiv.org/pdf/1502.08029.pdf)
+
+4. External memory 
     - [Hybrid computing using a neural network with dynamic external memory](http://www.nature.com/nature/journal/v538/n7626/full/nature20101.html) [[code](https://github.com/deepmind/dnc)]
     - [Neural Turing Machines](https://arxiv.org/abs/1410.5401) [[code](https://github.com/carpedm20/NTM-tensorflow)]
     - [A Growing Long-term Episodic & Semantic Memory](https://arxiv.org/pdf/1610.06402.pdf)

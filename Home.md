@@ -12,14 +12,14 @@
     - [Hierarchical Boundary-Aware Neural Encoder for Video Captioning](https://pdfs.semanticscholar.org/8548/8b4149ba9f683ec5c651a3d3f0b52d078a6e.pdf) [[code](http://imagelab.ing.unimore.it/video_captioning)]
 
 2. Question answering
-    - [Ask Me Anything: Dynamic Memory Networks for Natural Language Processing] (https://arxiv.org/pdf/1506.07285v1.pdf) [[code](https://github.com/swstarlab/DynamicMemoryNetworks)]
+    - [Ask Me Anything: Dynamic Memory Networks for Natural Language Processing](https://arxiv.org/abs/1506.07285) [[code](https://github.com/swstarlab/DynamicMemoryNetworks)]
     - [Memory networks](https://arxiv.org/abs/1410.3916)
     - [Dynamic Coattention Networks For Question Answering](https://arxiv.org/abs/1611.01604) [[code](https://github.com/marshmelloX/dynamic-coattention-network)]
 
 3. Attention (temporal)
-    - [Describing Videos by Exploiting Temporal Structure](https://arxiv.org/pdf/1502.08029.pdf)
+    - [Describing Videos by Exploiting Temporal Structure](https://arxiv.org/abs/1502.08029)
 
 4. External memory 
     - [Hybrid computing using a neural network with dynamic external memory](http://www.nature.com/nature/journal/v538/n7626/full/nature20101.html) [[code](https://github.com/deepmind/dnc)]
     - [Neural Turing Machines](https://arxiv.org/abs/1410.5401) [[code](https://github.com/carpedm20/NTM-tensorflow)]
-    - [A Growing Long-term Episodic & Semantic Memory](https://arxiv.org/pdf/1610.06402.pdf)
+    - [A Growing Long-term Episodic & Semantic Memory](https://arxiv.org/abs/1610.06402)

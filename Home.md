@@ -17,7 +17,7 @@
     - [Dynamic Coattention Networks For Question Answering](https://arxiv.org/abs/1611.01604) [[code](https://github.com/marshmelloX/dynamic-coattention-network)]
 
 3. Attention (temporal)
-    - [Describing Videos by Exploiting Temporal Structure](https://arxiv.org/abs/1502.08029)
+    - [Describing Videos by Exploiting Temporal Structure](https://arxiv.org/abs/1502.08029) [[code](https://github.com/yaoli/arctic-capgen-vid)]
 
 4. External memory 
     - [Hybrid computing using a neural network with dynamic external memory](http://www.nature.com/nature/journal/v538/n7626/full/nature20101.html) [[code](https://github.com/deepmind/dnc)]

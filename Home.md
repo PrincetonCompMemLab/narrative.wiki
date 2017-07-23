@@ -23,3 +23,7 @@
     - [Hybrid computing using a neural network with dynamic external memory](http://www.nature.com/nature/journal/v538/n7626/full/nature20101.html) [[code](https://github.com/deepmind/dnc)]
     - [Neural Turing Machines](https://arxiv.org/abs/1410.5401) [[code](https://github.com/carpedm20/NTM-tensorflow)]
     - [A Growing Long-term Episodic & Semantic Memory](https://arxiv.org/abs/1610.06402)
+
+5. Depth 
+    - [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) [[Tutorial](http://kaiminghe.com/icml16tutorial/index.html), [code](https://github.com/KaimingHe/deep-residual-networks)]
+    - [Densely Connected Convolutional Networks](https://arxiv.org/abs/1608.06993) [[code](https://github.com/liuzhuang13/DenseNet)]

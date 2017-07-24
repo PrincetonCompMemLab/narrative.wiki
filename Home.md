@@ -31,3 +31,4 @@
 6. Others
     - [Imagination-Augmented Agents for Deep Reinforcement Learning](https://arxiv.org/abs/1707.06203) - Combine model-free and model-based learning. 
     - [Overcoming catastrophic forgetting in neural networks](http://www.pnas.org/content/114/13/3521.abstract) [[code](https://github.com/ariseff/overcoming-catastrophic), [blog](http://rylanschaeffer.github.io/content/research/overcoming_catastrophic_forgetting/main.html)]- Learn multiple tasks sequentially
+    - [One Model To Learn Them All](https://arxiv.org/abs/1706.05137) - Learn multiple tasks; Block modeling

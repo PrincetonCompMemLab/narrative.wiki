@@ -28,5 +28,6 @@
     - [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) [[Tutorial](http://kaiminghe.com/icml16tutorial/index.html), [code](https://github.com/KaimingHe/deep-residual-networks)]
     - [Densely Connected Convolutional Networks](https://arxiv.org/abs/1608.06993) [[code](https://github.com/liuzhuang13/DenseNet)]
 
-6. Model-free + Model-based 
-    - [Imagination-Augmented Agents for Deep Reinforcement Learning](https://arxiv.org/abs/1707.06203)
+6. Others
+    - [Imagination-Augmented Agents for Deep Reinforcement Learning](https://arxiv.org/abs/1707.06203) - Combine model-free and model-based learning. 
+    - [http://www.pnas.org/content/114/13/3521.abstract](http://www.pnas.org/content/114/13/3521.abstract) - Learn multiple tasks sequentially

@@ -24,11 +24,9 @@
     - [Neural Turing Machines](https://arxiv.org/abs/1410.5401) [[code](https://github.com/carpedm20/NTM-tensorflow)]
     - [A Growing Long-term Episodic & Semantic Memory](https://arxiv.org/abs/1610.06402)
 
-5. Depth 
-    - [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) [[Tutorial](http://kaiminghe.com/icml16tutorial/index.html), [code](https://github.com/KaimingHe/deep-residual-networks)]
-    - [Densely Connected Convolutional Networks](https://arxiv.org/abs/1608.06993) [[code](https://github.com/liuzhuang13/DenseNet)]
-
-6. Others
+5. Other stuff
     - [Imagination-Augmented Agents for Deep Reinforcement Learning](https://arxiv.org/abs/1707.06203) - Combine model-free and model-based learning. 
     - [Overcoming catastrophic forgetting in neural networks](http://www.pnas.org/content/114/13/3521.abstract) [[code](https://github.com/ariseff/overcoming-catastrophic), [blog](http://rylanschaeffer.github.io/content/research/overcoming_catastrophic_forgetting/main.html)]- Learn multiple tasks sequentially
     - [One Model To Learn Them All](https://arxiv.org/abs/1706.05137) - Learn multiple tasks; Block modeling
+    - [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) [[Tutorial](http://kaiminghe.com/icml16tutorial/index.html), [code](https://github.com/KaimingHe/deep-residual-networks)] - Train deeper models. 
+    - [Densely Connected Convolutional Networks](https://arxiv.org/abs/1608.06993) [[code](https://github.com/liuzhuang13/DenseNet)] - Train deeper models. 

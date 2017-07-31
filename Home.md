@@ -16,15 +16,19 @@
     - [Memory networks](https://arxiv.org/abs/1410.3916)
     - [Dynamic Coattention Networks For Question Answering](https://arxiv.org/abs/1611.01604) [[code](https://github.com/marshmelloX/dynamic-coattention-network)]
 
-3. Attention (temporal)
+3. Storytelling 
+    - [Towards Story-like Visual Explanations by Watching Movies and Reading Books](https://arxiv.org/pdf/1506.06724.pdf) [[Project page](http://yknzhu.wixsite.com/mbweb)]
+    - Neural storyteller [[code](https://github.com/ryankiros/neural-storyteller)]
+
+4. Attention (temporal)
     - [Describing Videos by Exploiting Temporal Structure](https://arxiv.org/abs/1502.08029) [[code](https://github.com/yaoli/arctic-capgen-vid)]
 
-4. External memory 
+5. External memory 
     - [Hybrid computing using a neural network with dynamic external memory](http://www.nature.com/nature/journal/v538/n7626/full/nature20101.html) [[code](https://github.com/deepmind/dnc)]
     - [Neural Turing Machines](https://arxiv.org/abs/1410.5401) [[code](https://github.com/carpedm20/NTM-tensorflow)]
     - [A Growing Long-term Episodic & Semantic Memory](https://arxiv.org/abs/1610.06402)
 
-5. Other stuff
+6. Other stuff
     - [Imagination-Augmented Agents for Deep Reinforcement Learning](https://arxiv.org/abs/1707.06203) - Combine model-free and model-based learning. 
     - [Overcoming catastrophic forgetting in neural networks](http://www.pnas.org/content/114/13/3521.abstract) [[code](https://github.com/ariseff/overcoming-catastrophic), [blog](http://rylanschaeffer.github.io/content/research/overcoming_catastrophic_forgetting/main.html)]- Learn multiple tasks sequentially
     - [One Model To Learn Them All](https://arxiv.org/abs/1706.05137) [[code](https://github.com/tensorflow/tensor2tensor)] - Learn multiple tasks; Block modeling

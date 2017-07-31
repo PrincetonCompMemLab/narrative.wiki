@@ -17,7 +17,7 @@
     - [Dynamic Coattention Networks For Question Answering](https://arxiv.org/abs/1611.01604) [[code](https://github.com/marshmelloX/dynamic-coattention-network)]
 
 3. Storytelling 
-    - [Towards Story-like Visual Explanations by Watching Movies and Reading Books](https://arxiv.org/pdf/1506.06724.pdf) [[Project page](http://yknzhu.wixsite.com/mbweb)]
+    - [Towards Story-like Visual Explanations by Watching Movies and Reading Books](https://arxiv.org/pdf/1506.06724.pdf) [[Project page](http://yknzhu.wixsite.com/mbweb), [blog](http://www.somatic.io/blog/how-neural-storyteller-works)]
     - Neural storyteller [[code](https://github.com/ryankiros/neural-storyteller)]
 
 4. Attention (temporal)

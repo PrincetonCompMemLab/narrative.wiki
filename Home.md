@@ -10,6 +10,8 @@
 1. Event segmentation
     - [Hierarchical Multiscale Recurrent Neural Networks](https://arxiv.org/abs/1609.01704) [code]
     - [Hierarchical Boundary-Aware Neural Encoder for Video Captioning](https://pdfs.semanticscholar.org/8548/8b4149ba9f683ec5c651a3d3f0b52d078a6e.pdf) [[code](http://imagelab.ing.unimore.it/video_captioning)]
+    - [Modeling Unsupervised Event Segmentation: Learning Event Boundaries
+from Prediction Errors] (https://pdfs.semanticscholar.org/0d96/ba6dc1ebef681a7cdfb2c828423e198b7fe6.pdf) [code]
 
 2. Question answering
     - [Ask Me Anything: Dynamic Memory Networks for Natural Language Processing](https://arxiv.org/abs/1506.07285) [[code](https://github.com/swstarlab/DynamicMemoryNetworks)]
@@ -27,7 +29,11 @@
     - [Neural Turing Machines](https://arxiv.org/abs/1410.5401) [[code](https://github.com/carpedm20/NTM-tensorflow)]
     - [A Growing Long-term Episodic & Semantic Memory](https://arxiv.org/abs/1610.06402)
 
-6. Other stuff
+6. Statistical learning
+    - [Distributed representations of action sequences in anterior
+cingulate cortex: A recurrent neural network approach] (https://link.springer.com/article/10.3758/s13423-017-1280-1)
+
+7. Other stuff
     - [Imagination-Augmented Agents for Deep Reinforcement Learning](https://arxiv.org/abs/1707.06203) - Combine model-free and model-based learning. 
     - [Overcoming catastrophic forgetting in neural networks](http://www.pnas.org/content/114/13/3521.abstract) [[code](https://github.com/ariseff/overcoming-catastrophic), [blog](http://rylanschaeffer.github.io/content/research/overcoming_catastrophic_forgetting/main.html)]- Learn multiple tasks sequentially
     - [One Model To Learn Them All](https://arxiv.org/abs/1706.05137) [[code](https://github.com/tensorflow/tensor2tensor)] - Learn multiple tasks; Block modeling

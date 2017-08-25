@@ -29,8 +29,7 @@
     - [A Growing Long-term Episodic & Semantic Memory](https://arxiv.org/abs/1610.06402)
 
 6. Statistical learning
-    - [Distributed representations of action sequences in anterior
-cingulate cortex: A recurrent neural network approach] (https://link.springer.com/article/10.3758/s13423-017-1280-1)
+    - [Distributed representations of action sequences in anterior cingulate cortex: A recurrent neural network approach](https://link.springer.com/article/10.3758/s13423-017-1280-1)
 
 7. Other stuff
     - [Imagination-Augmented Agents for Deep Reinforcement Learning](https://arxiv.org/abs/1707.06203) - Combine model-free and model-based learning. 

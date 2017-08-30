@@ -31,7 +31,7 @@
 6. Statistical learning
     - [Distributed representations of action sequences in anterior cingulate cortex: A recurrent neural network approach](https://link.springer.com/article/10.3758/s13423-017-1280-1)
 
-7. Symbolic computations
+7. Symbolic computation
     - [Holographic reduced representations](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=377968)
     - [Neural representations of compositional structures: representing and manipulating vector spaces with spiking neurons](http://www.tandfonline.com/doi/abs/10.1080/09540091.2011.571761)
     - [Schema Networks: Zero-shot Transfer with a Generative Causal Model of Intuitive Physics](https://arxiv.org/abs/1706.04317)

@@ -31,6 +31,7 @@
     - [Symbolic, Distributed and Distributional Representations for Natural
 Language Processing in the Era of Deep Learning](https://arxiv.org/abs/1702.00764) 
     - [Embedding Probabilities in Predication Space with Hermitian Holographic Reduced Representations](http://www.puttypeg.net/papers/embedding-probabilities.pdf) 
+    - [Recurrent Neural Network Grammars](https://arxiv.org/abs/1602.07776) [[code](https://github.com/clab/rnng), [motivation](http://tallinzen.net/media/papers/linzen_dupoux_goldberg_2016_tacl.pdf)]
 
 
 

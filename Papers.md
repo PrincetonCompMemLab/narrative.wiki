@@ -25,13 +25,15 @@
 
 7. Symbolic computation
     - [Holographic reduced representations](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=377968)
-    - [Neural representations of compositional structures: representing and manipulating vector spaces with spiking neurons](http://www.tandfonline.com/doi/abs/10.1080/09540091.2011.571761)
+        - [Neural representations of compositional structures: representing and manipulating vector spaces with spiking neurons](http://www.tandfonline.com/doi/abs/10.1080/09540091.2011.571761)
     - [Schema Networks: Zero-shot Transfer with a Generative Causal Model of Intuitive Physics](https://arxiv.org/abs/1706.04317)
     - [Embedding Entities and Relations for Learning and Inference in Knowledge Bases](https://arxiv.org/abs/1412.6575)
     - [Symbolic, Distributed and Distributional Representations for Natural
 Language Processing in the Era of Deep Learning](https://arxiv.org/abs/1702.00764) 
     - [Embedding Probabilities in Predication Space with Hermitian Holographic Reduced Representations](http://www.puttypeg.net/papers/embedding-probabilities.pdf) 
     - [Recurrent Neural Network Grammars](https://arxiv.org/abs/1602.07776) [[code](https://github.com/clab/rnng), [motivation](http://tallinzen.net/media/papers/linzen_dupoux_goldberg_2016_tacl.pdf), [sup](https://arxiv.org/abs/1611.05774)]
+        - [Learning to Compose Words into Sentences with Reinforcement Learning](https://arxiv.org/abs/1611.09100)
+        - [Jointly Learning Sentence Embeddings and Syntax with Unsupervised Tree-LSTMs](https://arxiv.org/abs/1705.09189)
 
 
 
@@ -40,4 +42,4 @@ Language Processing in the Era of Deep Learning](https://arxiv.org/abs/1702.0076
     - [Overcoming catastrophic forgetting in neural networks](http://www.pnas.org/content/114/13/3521.abstract) [[code](https://github.com/ariseff/overcoming-catastrophic), [blog](http://rylanschaeffer.github.io/content/research/overcoming_catastrophic_forgetting/main.html)]- Learn multiple tasks sequentially
     - [One Model To Learn Them All](https://arxiv.org/abs/1706.05137) [[code](https://github.com/tensorflow/tensor2tensor)] - Learn multiple tasks; Block modeling
     - [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) [[Tutorial](http://kaiminghe.com/icml16tutorial/index.html), [code](https://github.com/KaimingHe/deep-residual-networks)] - Train deeper models. 
-    - [Densely Connected Convolutional Networks](https://arxiv.org/abs/1608.06993) [[code](https://github.com/liuzhuang13/DenseNet)] - Train deeper models. 
+        - [Densely Connected Convolutional Networks](https://arxiv.org/abs/1608.06993) [[code](https://github.com/liuzhuang13/DenseNet)] - Train deeper models. 

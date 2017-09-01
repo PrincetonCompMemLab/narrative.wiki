@@ -24,12 +24,13 @@
     - [Distributed representations of action sequences in anterior cingulate cortex: A recurrent neural network approach](https://link.springer.com/article/10.3758/s13423-017-1280-1)
 
 7. Symbolic computation
-    - [Holographic reduced representations](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=377968)
+    - [Holographic reduced representations](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=377968) [[HRR playground](https://github.com/mundya/hrr-playground), [a tensorflow example](https://github.com/QihongL/holographic_memory)]
         - [Holographic Recurrent Networks](https://papers.nips.cc/paper/687-holographic-recurrent-networks.pdf)
         - [Neural representations of compositional structures: representing and manipulating vector spaces with spiking neurons](http://www.tandfonline.com/doi/abs/10.1080/09540091.2011.571761)
         - [Integrating structure and meaning: a distributed model of
 analogical mapping](http://onlinelibrary.wiley.com/store/10.1207/s15516709cog2502_3/asset/s15516709cog2502_3.pdf?v=1&t=j70mlgtk&s=d57abcae9a12ab757df312bad8b8f728bc534a0d)
         - [Embedding Probabilities in Predication Space with Hermitian Holographic Reduced Representations](http://www.puttypeg.net/papers/embedding-probabilities.pdf) 
+        - [Associative Long Short-Term Memory](https://arxiv.org/abs/1602.03032) [[code](https://github.com/mohammadpz/Associative_LSTM)]
     - [Schema Networks: Zero-shot Transfer with a Generative Causal Model of Intuitive Physics](https://arxiv.org/abs/1706.04317)
     - learning relations
         - [Embedding Entities and Relations for Learning and Inference in Knowledge Bases](https://arxiv.org/abs/1412.6575)

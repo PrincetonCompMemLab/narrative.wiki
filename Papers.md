@@ -14,6 +14,7 @@
 
 4. Attention (temporal)
     - [Describing Videos by Exploiting Temporal Structure](https://arxiv.org/abs/1502.08029) [[code](https://github.com/yaoli/arctic-capgen-vid)]
+    - [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
 
 5. External memory 
     - [Hybrid computing using a neural network with dynamic external memory](http://www.nature.com/nature/journal/v538/n7626/full/nature20101.html) [[code](https://github.com/deepmind/dnc)]
@@ -35,11 +36,18 @@ analogical mapping](http://onlinelibrary.wiley.com/store/10.1207/s15516709cog250
     - learning relations
         - [Embedding Entities and Relations for Learning and Inference in Knowledge Bases](https://arxiv.org/abs/1412.6575)
         - [Learning Multi-Relational Semantics Using Neural-Embedding Models](https://arxiv.org/abs/1411.4072)
-    - [Recurrent Neural Network Grammars](https://arxiv.org/abs/1602.07776) [[code](https://github.com/clab/rnng), [motivation](http://tallinzen.net/media/papers/linzen_dupoux_goldberg_2016_tacl.pdf), [sup](https://arxiv.org/abs/1611.05774)]
+        - [Dynamic Entity Representations in Neural Language Models](https://arxiv.org/abs/1708.00781)
+        - [Neural Symbolic Machines: Learning Semantic Parsers on Freebase with Weak Supervision](http://aclanthology.coli.uni-saarland.de/pdf/P/P17/P17-1003.pdf)
+    - learning relation between graphs
+        - [graph2vec: Learning Distributed Representations of Graphs](https://arxiv.org/abs/1707.05005) 
+    - learning grammar 
+        - [Recurrent Neural Network Grammars](https://arxiv.org/abs/1602.07776) [[code](https://github.com/clab/rnng), [motivation](http://tallinzen.net/media/papers/linzen_dupoux_goldberg_2016_tacl.pdf), [sup](https://arxiv.org/abs/1611.05774)]
         - [Jointly Learning Sentence Embeddings and Syntax with Unsupervised Tree-LSTMs](https://arxiv.org/abs/1705.09189)
         - [Improved Semantic Representations From Tree-Structured LSTMs](https://arxiv.org/abs/1503.00075)
         - [Cross-Sentence N-ary Relation Extraction with Graph LSTMs](https://arxiv.org/abs/1708.03743)
-    - [Learning to Compose Words into Sentences with Reinforcement Learning](https://arxiv.org/abs/1611.09100)
+    - high level task 
+        - [Learning to Compose Words into Sentences with Reinforcement Learning](https://arxiv.org/abs/1611.09100)
+
 
 
 

@@ -36,8 +36,10 @@ analogical mapping](http://onlinelibrary.wiley.com/store/10.1207/s15516709cog250
         - [Embedding Entities and Relations for Learning and Inference in Knowledge Bases](https://arxiv.org/abs/1412.6575)
         - [Learning Multi-Relational Semantics Using Neural-Embedding Models](https://arxiv.org/abs/1411.4072)
     - [Recurrent Neural Network Grammars](https://arxiv.org/abs/1602.07776) [[code](https://github.com/clab/rnng), [motivation](http://tallinzen.net/media/papers/linzen_dupoux_goldberg_2016_tacl.pdf), [sup](https://arxiv.org/abs/1611.05774)]
-        - [Learning to Compose Words into Sentences with Reinforcement Learning](https://arxiv.org/abs/1611.09100)
         - [Jointly Learning Sentence Embeddings and Syntax with Unsupervised Tree-LSTMs](https://arxiv.org/abs/1705.09189)
+        - [Improved Semantic Representations From Tree-Structured LSTMs](https://arxiv.org/abs/1503.00075)
+        - [Cross-Sentence N-ary Relation Extraction with Graph LSTMs](https://arxiv.org/abs/1708.03743)
+    - [Learning to Compose Words into Sentences with Reinforcement Learning](https://arxiv.org/abs/1611.09100)
 
 
 

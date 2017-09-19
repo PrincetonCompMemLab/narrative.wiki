@@ -57,3 +57,4 @@ analogical mapping](http://onlinelibrary.wiley.com/store/10.1207/s15516709cog250
     - [One Model To Learn Them All](https://arxiv.org/abs/1706.05137) [[code](https://github.com/tensorflow/tensor2tensor)] - Learn multiple tasks; Block modeling
     - [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) [[Tutorial](http://kaiminghe.com/icml16tutorial/index.html), [code](https://github.com/KaimingHe/deep-residual-networks)] - Train deeper models. 
         - [Densely Connected Convolutional Networks](https://arxiv.org/abs/1608.06993) [[code](https://github.com/liuzhuang13/DenseNet)] - Train deeper models. 
+    - [Papers - Architecture Search](http://realai.org/architecture-search/)

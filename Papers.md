@@ -3,6 +3,7 @@
     - [Hierarchical Multiscale Recurrent Neural Networks](https://arxiv.org/abs/1609.01704) [code]
     - [Hierarchical Boundary-Aware Neural Encoder for Video Captioning](https://pdfs.semanticscholar.org/8548/8b4149ba9f683ec5c651a3d3f0b52d078a6e.pdf) [[code](http://imagelab.ing.unimore.it/video_captioning)]
     - [Modeling Unsupervised Event Segmentation: Learning Event Boundaries from Prediction Errors](https://pdfs.semanticscholar.org/0d96/ba6dc1ebef681a7cdfb2c828423e198b7fe6.pdf)
+    - [TRACX: A Recognition-Based Connectionist Framework for Sequence Segmentation and Chunk Extraction](http://leadserv.u-bourgogne.fr/files/publications/000668-tracx-a-recognition-based-connectionist-framework-for-sequence-segmentation-and-chunk-extraction.pdf)
 
 2. Question answering
     - [Ask Me Anything: Dynamic Memory Networks for Natural Language Processing](https://arxiv.org/abs/1506.07285) [[code](https://github.com/swstarlab/DynamicMemoryNetworks)]

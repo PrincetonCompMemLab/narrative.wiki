@@ -27,6 +27,7 @@
 
 7. Symbolic computation
     - NIPS workshop: [Integrating Neural and Symbolic Approaches](http://daselab.cs.wright.edu/nesy/CoCo2016/coco_nips_2016_pre-proceedings.pdf)
+    - [Sentence gestalt model](http://cseweb.ucsd.edu/~gary/PAPER-SUGGESTIONS/stjohn-mclelland-aij-1990.pdf) John and Mcclelland
     - [Holographic reduced representations](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=377968) [[HRR playground](https://github.com/mundya/hrr-playground), [a tensorflow example](https://github.com/QihongL/holographic_memory)]
         - [Holographic Recurrent Networks](https://papers.nips.cc/paper/687-holographic-recurrent-networks.pdf)
         - [Neural representations of compositional structures: representing and manipulating vector spaces with spiking neurons](http://www.tandfonline.com/doi/abs/10.1080/09540091.2011.571761)

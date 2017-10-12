@@ -52,9 +52,10 @@ analogical mapping](http://onlinelibrary.wiley.com/store/10.1207/s15516709cog250
         - [Learning to Compose Words into Sentences with Reinforcement Learning](https://arxiv.org/abs/1611.09100)
 
 
+8. Empirical papers: 
+    - [Rethinking the Role of the Angular Gyrus in Remembering the Past and Imagining the Future: The Contextual Integration Model](http://journals.sagepub.com/doi/10.1177/1073858417735514?t=1&cn=ZmxleGlibGVfcmVjc18y&refsrc=email&iid=9792ff6cdb68496eaa1cdffe35b0b441&uid=736617087439929344&nid=244+272699400&)
 
-
-8. Other stuff
+9. Other stuff
     - [Imagination-Augmented Agents for Deep Reinforcement Learning](https://arxiv.org/abs/1707.06203) - Combine model-free and model-based learning. 
     - [Overcoming catastrophic forgetting in neural networks](http://www.pnas.org/content/114/13/3521.abstract) [[code](https://github.com/ariseff/overcoming-catastrophic), [blog](http://rylanschaeffer.github.io/content/research/overcoming_catastrophic_forgetting/main.html)]- Learn multiple tasks sequentially
     - [One Model To Learn Them All](https://arxiv.org/abs/1706.05137) [[code](https://github.com/tensorflow/tensor2tensor)] - Learn multiple tasks; Block modeling
